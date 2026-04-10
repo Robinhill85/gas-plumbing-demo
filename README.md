@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gas Plumbing Demo
 
-## Getting Started
+A demo marketing website for a fictional UK gas & plumbing business, built quickly with [Claude Code](https://claude.com/claude-code) as a starting point for further development.
 
-First, run the development server:
+**Stack:** Next.js 16 (App Router) · React 19 · Tailwind CSS v4 · TypeScript
+
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Other commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build    # production build
+npm start        # run the production build
+npm run lint     # eslint
+```
 
-## Learn More
+## Where things live
 
-To learn more about Next.js, take a look at the following resources:
+- `app/lib/site.ts` — business details (name, phone, address, hours). **Edit here**, not inside pages.
+- `app/globals.css` — Tailwind v4 theme tokens (brand colors, etc.).
+- `app/page.tsx` — homepage.
+- `app/{about,services,book,contact}/` — other pages.
+- `app/components/` — header, footer, floating CTA.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Working with Claude Code
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+See [`AGENTS.md`](./AGENTS.md) for context an AI coding agent (or a new human contributor) needs to be productive on this project — stack notes, file layout, what's stubbed, and what to work on next.
 
-## Deploy on Vercel
+## Status
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is a demo. Forms are UI-only (not wired to a backend), testimonials are placeholder copy, and business details in `app/lib/site.ts` need to be replaced with real ones before going live. See the "Things that are stubbed" section in `AGENTS.md`.
